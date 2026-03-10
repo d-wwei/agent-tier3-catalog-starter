@@ -1,0 +1,25 @@
+{
+  "id": "tavily-mcp",
+  "name": "Tavily MCP",
+  "category": "Agent Enhancement",
+  "kind": "mcp",
+  "install_mode": "guided",
+  "summary": "Search-focused MCP optimized for agent retrieval and fresh web results.",
+  "description": "Catalog entry for Tavily MCP with guided setup, env prompts, and self-managed status recording.",
+  "why_recommended": "Often the fastest route to live search capability for agents that need current information.",
+  "homepage": "https://tavily.com/",
+  "setup_url": "https://docs.tavily.com/",
+  "package_hint": null,
+  "supports": ["claude-code", "codex", "gemini"],
+  "env_vars": [
+    {
+      "name": "TAVILY_API_KEY",
+      "label": "Tavily API key",
+      "required": true,
+      "secret": true
+    }
+  ],
+  "notes": [
+    "Recommended when freshness matters more than deep crawling."
+  ]
+}

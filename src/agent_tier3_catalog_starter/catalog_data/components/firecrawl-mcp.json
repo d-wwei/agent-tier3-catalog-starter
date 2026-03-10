@@ -1,0 +1,25 @@
+{
+  "id": "firecrawl-mcp",
+  "name": "Firecrawl MCP",
+  "category": "Agent Enhancement",
+  "kind": "mcp",
+  "install_mode": "guided",
+  "summary": "Web crawling and structured extraction MCP for content acquisition workflows.",
+  "description": "Catalog entry for Firecrawl MCP. This starter captures env requirements and setup references while keeping lifecycle self-managed.",
+  "why_recommended": "Useful when the agent needs reliable site crawling or extraction beyond basic readers.",
+  "homepage": "https://www.firecrawl.dev/",
+  "setup_url": "https://docs.firecrawl.dev/",
+  "package_hint": null,
+  "supports": ["claude-code", "codex", "gemini"],
+  "env_vars": [
+    {
+      "name": "FIRECRAWL_API_KEY",
+      "label": "Firecrawl API key",
+      "required": true,
+      "secret": true
+    }
+  ],
+  "notes": [
+    "Firecrawl usually needs account-side limits and quotas checked separately."
+  ]
+}

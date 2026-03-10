@@ -1,0 +1,25 @@
+{
+  "id": "vercel-agent-browser",
+  "name": "Vercel agent-browser",
+  "category": "Agent Enhancement",
+  "kind": "browser-tool",
+  "install_mode": "guided",
+  "summary": "Browser-capable agent tool for page interaction and dynamic website workflows.",
+  "description": "Catalog entry for Vercel agent-browser. This starter keeps setup guided and records state rather than managing browser runtime for the user.",
+  "why_recommended": "Good fit when the agent needs interactive browsing instead of static retrieval only.",
+  "homepage": "https://vercel.com/",
+  "setup_url": "https://vercel.com/",
+  "package_hint": null,
+  "supports": ["claude-code", "codex", "gemini"],
+  "env_vars": [
+    {
+      "name": "VERCEL_TOKEN",
+      "label": "Vercel token",
+      "required": false,
+      "secret": true
+    }
+  ],
+  "notes": [
+    "Keep guided because local browser/runtime assumptions vary heavily by platform."
+  ]
+}

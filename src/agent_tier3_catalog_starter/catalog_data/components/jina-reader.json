@@ -1,0 +1,18 @@
+{
+  "id": "jina-reader",
+  "name": "Jina Reader",
+  "category": "Agent Enhancement",
+  "kind": "reader",
+  "install_mode": "snippet",
+  "summary": "Lightweight reader endpoint for turning pages into agent-friendly text.",
+  "description": "Catalog entry for Jina Reader. This repository can treat it as a snippet-based integration because usage is usually config-level and lightweight.",
+  "why_recommended": "Fast path for read-only retrieval without adding heavier crawl/search stacks.",
+  "homepage": "https://jina.ai/reader/",
+  "setup_url": "https://jina.ai/reader/",
+  "package_hint": "Use the hosted reader endpoint with env-backed headers if needed.",
+  "supports": ["claude-code", "codex", "gemini"],
+  "env_vars": [],
+  "notes": [
+    "Suitable for snippet apply because integration is typically endpoint-level rather than lifecycle-heavy."
+  ]
+}

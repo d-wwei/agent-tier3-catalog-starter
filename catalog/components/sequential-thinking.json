@@ -1,0 +1,18 @@
+{
+  "id": "sequential-thinking",
+  "name": "Sequential Thinking",
+  "category": "Agent Enhancement",
+  "kind": "skill",
+  "install_mode": "snippet",
+  "summary": "Reasoning scaffold for longer stepwise decomposition and controlled deliberation.",
+  "description": "Catalog entry for Sequential Thinking. This repo handles it as a snippet-first install because it is generally prompt/config oriented.",
+  "why_recommended": "Useful when the user wants a reusable reasoning mode without adding large platform glue.",
+  "homepage": "https://github.com/modelcontextprotocol/servers",
+  "setup_url": "https://github.com/modelcontextprotocol/servers",
+  "package_hint": "Prompt/config snippet based integration.",
+  "supports": ["claude-code", "codex", "gemini"],
+  "env_vars": [],
+  "notes": [
+    "Marked snippet because most teams apply it as agent guidance rather than a long-running managed dependency."
+  ]
+}

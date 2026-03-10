@@ -1,0 +1,32 @@
+{
+  "id": "feishu-mcp",
+  "name": "Feishu Official MCP",
+  "category": "Infrastructure",
+  "kind": "mcp",
+  "install_mode": "guided",
+  "summary": "Official Feishu/Lark MCP for workspace and collaboration workflows.",
+  "description": "Catalog entry for the official Feishu MCP. The starter guides setup and records state without owning runtime lifecycle.",
+  "why_recommended": "Baseline integration for teams operating in Feishu/Lark environments.",
+  "homepage": "https://open.feishu.cn/",
+  "setup_url": "https://open.feishu.cn/",
+  "package_hint": null,
+  "supports": ["claude-code", "codex", "gemini"],
+  "env_vars": [
+    {
+      "name": "FEISHU_APP_ID",
+      "label": "Feishu app ID",
+      "required": true,
+      "secret": true
+    },
+    {
+      "name": "FEISHU_APP_SECRET",
+      "label": "Feishu app secret",
+      "required": true,
+      "secret": true
+    }
+  ],
+  "notes": [
+    "Tenant-specific permissions still need to be granted in Feishu.",
+    "Default mode is guided because MCP distribution details may vary."
+  ]
+}

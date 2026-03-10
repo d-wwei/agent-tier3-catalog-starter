@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: Agent Tier 3 Catalog Starter
+  short_description: Catalog-only Tier 3 MCP and skill recommender with guided install records.
+  default_prompt: Recommend, select, guide install, and record catalog-only Tier 3 MCPs and skills for this workspace.

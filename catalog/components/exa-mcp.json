@@ -1,0 +1,26 @@
+{
+  "id": "exa-mcp",
+  "name": "Exa MCP",
+  "category": "Agent Enhancement",
+  "kind": "mcp",
+  "install_mode": "guided",
+  "summary": "High-quality web search and knowledge retrieval for research-heavy agents.",
+  "description": "Catalog entry for Exa MCP, managed here as a self-managed guided install with env prompting and workspace records.",
+  "why_recommended": "Strong fit for research and fact-finding agents that need higher signal than generic search.",
+  "homepage": "https://www.exa.ai/",
+  "setup_url": "https://docs.exa.ai/",
+  "package_hint": null,
+  "supports": ["claude-code", "codex", "gemini"],
+  "env_vars": [
+    {
+      "name": "EXA_API_KEY",
+      "label": "Exa API key",
+      "required": true,
+      "secret": true
+    }
+  ],
+  "notes": [
+    "Keep API keys in .tier3-catalog/.env.local or your shell profile.",
+    "Use generated snippets as copyable config, not as hidden automation."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "github-mcp",
+  "name": "GitHub MCP",
+  "category": "Infrastructure",
+  "kind": "mcp",
+  "install_mode": "guided",
+  "summary": "GitHub access for repository, issue, pull request, and automation workflows.",
+  "description": "Catalog entry for GitHub MCP with workspace-scoped setup artifacts and state tracking.",
+  "why_recommended": "Common baseline MCP for engineering agents that interact with repositories and pull requests.",
+  "homepage": "https://github.com/",
+  "setup_url": "https://github.com/",
+  "package_hint": null,
+  "supports": ["claude-code", "codex", "gemini"],
+  "env_vars": [
+    {
+      "name": "GITHUB_TOKEN",
+      "label": "GitHub personal access token",
+      "required": true,
+      "secret": true
+    }
+  ],
+  "notes": [
+    "Prefer least-privilege PAT scopes.",
+    "If your agent platform already injects GitHub auth, record it as self-managed."
+  ]
+}

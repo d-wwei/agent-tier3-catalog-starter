@@ -1,0 +1,19 @@
+{
+  "id": "anthropic-financial-services-plugins",
+  "name": "Anthropic Financial Services Plugins",
+  "category": "Financial",
+  "kind": "skill-pack",
+  "install_mode": "guided",
+  "summary": "Financial analysis plugin set for regulated workflows and market-oriented tasks.",
+  "description": "Catalog entry for Anthropic financial-services-plugins. This repository treats it as a guided, self-managed integration with local record keeping.",
+  "why_recommended": "Useful when the agent needs financial retrieval or finance-specific tools without bloating the main starter.",
+  "homepage": "https://github.com/anthropics/financial-services-plugins",
+  "setup_url": "https://github.com/anthropics/financial-services-plugins",
+  "package_hint": null,
+  "supports": ["claude-code", "codex", "gemini"],
+  "env_vars": [],
+  "notes": [
+    "Treat as guided install unless your environment already standardizes Anthropic plugin onboarding.",
+    "Record completion in .tier3-catalog/state.json after manual setup."
+  ]
+}
