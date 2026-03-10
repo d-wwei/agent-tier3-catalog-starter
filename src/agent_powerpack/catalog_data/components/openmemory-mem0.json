@@ -4,7 +4,7 @@
   "category": "Agent Enhancement",
   "kind": "memory-mcp",
   "install_mode": "guided",
-  "summary": "External memory layer for agents when a dedicated memory product is intentionally separated from the main starter.",
+  "summary": "External memory layer for agents when a dedicated memory product is intentionally separated from the main installer.",
   "description": "Catalog entry for OpenMemory / Mem0. It stays an optional guided integration here, not a built-in memory system.",
   "why_recommended": "Lets the user opt into external memory tooling without dragging memory architecture into this repository.",
   "homepage": "https://mem0.ai/",
@@ -20,6 +20,6 @@
     }
   ],
   "notes": [
-    "This starter records the choice and setup data only; it does not become a memory system."
+    "This tool records the choice and setup data only; it does not become a memory system."
   ]
 }

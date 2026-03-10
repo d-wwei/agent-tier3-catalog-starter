@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "agent-powerpack"
 version = "0.1.0"
-description = "Lightweight starter and installable skill for one-click agent capability powerpacks."
+description = "Lightweight installer and bootstrap tool for one-click agent capability powerpacks."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"

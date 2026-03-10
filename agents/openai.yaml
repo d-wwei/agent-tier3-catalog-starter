@@ -1,5 +1,0 @@
-version: 1
-interface:
-  display_name: Agent Powerpack
-  short_description: One-click agent capability powerpack catalog with guided install records.
-  default_prompt: Recommend, select, guide install, and record one-click agent capability powerpacks for this workspace.

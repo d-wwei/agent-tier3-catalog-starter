@@ -5,7 +5,7 @@
   "kind": "mcp",
   "install_mode": "guided",
   "summary": "Official Feishu/Lark MCP for workspace and collaboration workflows.",
-  "description": "Catalog entry for the official Feishu MCP. The starter guides setup and records state without owning runtime lifecycle.",
+  "description": "Catalog entry for the official Feishu MCP. This tool guides setup and records state without owning runtime lifecycle.",
   "why_recommended": "Baseline integration for teams operating in Feishu/Lark environments.",
   "homepage": "https://open.feishu.cn/",
   "setup_url": "https://open.feishu.cn/",

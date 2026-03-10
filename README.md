@@ -2,7 +2,7 @@
 
 [中文说明](./README.zh-CN.md)
 
-Lightweight installable skill / starter for one-click agent capability powerpacks.
+Lightweight installer / bootstrap tool for one-click agent capability powerpacks.
 
 This repository is intentionally narrow:
 
@@ -14,11 +14,17 @@ This repository is intentionally narrow:
 
 ## Positioning
 
-`agent-powerpack` is a dedicated capability powerpack manager for Claude Code, Codex, and Gemini agents.
+`agent-powerpack` is a dedicated installer for agent capability powerpacks.
 
 Default philosophy:
 
 `recommend + choose + guided install + self-managed record`
+
+Usage pattern:
+
+- Run it when initializing or reconfiguring a workspace
+- Do not register it as a day-to-day skill
+- Treat it as a low-frequency setup tool
 
 ## Catalog Scope
 
@@ -45,8 +51,6 @@ Financial:
 
 ```text
 agent-powerpack/
-├── SKILL.md
-├── agents/openai.yaml
 ├── README.md
 ├── README.zh-CN.md
 ├── catalog/components/
@@ -146,7 +150,7 @@ Notes:
 
 ## Why This Exists
 
-Main companion starters tend to accumulate too many responsibilities. This repository keeps agent capability powerpacks isolated so the agent can use them as a dedicated enhancement tool.
+Main companion repositories tend to accumulate too many responsibilities. This repository keeps capability pack setup isolated as a dedicated installer.
 
 ## Development
 

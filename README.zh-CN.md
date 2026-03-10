@@ -2,7 +2,7 @@
 
 [English README](./README.md)
 
-一个轻量、独立、可安装的 skill / starter，专门用于管理“一键增强 agent 能力”的基础工具包。
+一个轻量、独立的 installer / bootstrap tool，专门用于管理“一键增强 agent 能力”的基础工具包。
 
 它只做四件事：
 
@@ -17,9 +17,15 @@
 
 ## 产品定位
 
-这是一个给 Claude Code / Codex / Gemini agent 用的专用工具仓库。
+这是一个专门给 agent 做初始化安装和低频重配置的工具仓库。
 
 它的职责边界非常单一：帮助 agent 管理一批可选的能力增强工具包，保持低耦合、可扩展、易维护。
+
+使用方式：
+
+- 只在初始化工作区或重配置时调用
+- 不要把它注册成日常常驻 skill
+- 把它当成低频安装工具，而不是持续使用的工作能力
 
 ## 当前 Catalog 范围
 
@@ -46,8 +52,6 @@ Agent 增强：
 
 ```text
 agent-powerpack/
-├── SKILL.md
-├── agents/openai.yaml
 ├── README.md
 ├── README.zh-CN.md
 ├── catalog/components/
@@ -147,7 +151,7 @@ CLI 会在目标工作区写入：
 
 ## 为什么单独做这个仓库
 
-主 starter 不应该持续膨胀。agent 能力增强工具包这件事适合单独拆成一个轻量仓库，让 agent 把它当成“专用安装与启用工具”来使用。
+主伴随仓库不应该持续膨胀。agent 能力增强工具包这件事适合单独拆成一个轻量仓库，让 agent 把它当成“专用安装与启用工具”来使用。
 
 ## 开发
 

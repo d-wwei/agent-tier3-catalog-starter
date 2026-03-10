@@ -2,7 +2,7 @@
   "id": "sequential-thinking",
   "name": "Sequential Thinking",
   "category": "Agent Enhancement",
-  "kind": "skill",
+  "kind": "reasoning-pack",
   "install_mode": "snippet",
   "summary": "Reasoning scaffold for longer stepwise decomposition and controlled deliberation.",
   "description": "Catalog entry for Sequential Thinking. This repo handles it as a snippet-first install because it is generally prompt/config oriented.",
