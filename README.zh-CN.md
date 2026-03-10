@@ -1,5 +1,7 @@
 # agent-powerpack
 
+[English README](./README.md)
+
 一个轻量、独立、可安装的 skill / starter，专门用于管理“一键增强 agent 能力”的基础工具包。
 
 它只做四件事：
@@ -8,13 +10,6 @@
 - 选择组件
 - 安装引导
 - 自管记录
-
-它明确不做：
-
-- memory system
-- IM bridge
-- 多平台主 bootstrap
-- 第三方生命周期的重托管
 
 默认哲学：
 

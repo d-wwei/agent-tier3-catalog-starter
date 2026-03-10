@@ -1,5 +1,7 @@
 # agent-powerpack
 
+[中文说明](./README.zh-CN.md)
+
 Lightweight installable skill / starter for one-click agent capability powerpacks.
 
 This repository is intentionally narrow:
@@ -13,13 +15,6 @@ This repository is intentionally narrow:
 ## Positioning
 
 `agent-powerpack` is a dedicated capability powerpack manager for Claude Code, Codex, and Gemini agents.
-
-It is not:
-
-- a memory framework
-- an IM bridge
-- a universal bootstrap repo
-- a heavy runtime lifecycle manager for third-party tools
 
 Default philosophy:
 
