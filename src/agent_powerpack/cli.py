@@ -14,10 +14,10 @@ SUPPORTED_AGENTS = ["claude-code", "codex", "gemini"]
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="tier3-catalog",
-        description="Catalog-only Tier 3 MCP and skill recommender, installer guide, and self-managed recorder.",
+        prog="agent-powerpack",
+        description="One-click agent capability powerpack catalog, install guide, and self-managed recorder.",
     )
-    parser.add_argument("--workspace", default=".", help="Workspace to store .tier3-catalog state in.")
+    parser.add_argument("--workspace", default=".", help="Workspace to store .agent-powerpack state in.")
 
     subparsers = parser.add_subparsers(dest="command", required=True)
 
@@ -165,7 +165,7 @@ def main(argv: List[str] | None = None) -> int:
             print(payload)
             return 0
         state = json.loads(payload)
-        print(f"State file: {workspace / '.tier3-catalog' / 'state.json'}")
+        print(f"State file: {workspace / '.agent-powerpack' / 'state.json'}")
         for component_id, record in state["components"].items():
             print(f"- {component_id}: {record['status']} ({record.get('agent', 'n/a')})")
         return 0

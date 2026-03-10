@@ -1,6 +1,6 @@
-# agent-tier3-catalog-starter
+# agent-powerpack
 
-一个轻量、独立、可安装的 skill / starter，专门用于管理 catalog-only 的 Tier 3 MCP 与 skill。
+一个轻量、独立、可安装的 skill / starter，专门用于管理“一键增强 agent 能力”的基础工具包。
 
 它只做四件事：
 
@@ -24,7 +24,7 @@
 
 这是一个给 Claude Code / Codex / Gemini agent 用的专用工具仓库。
 
-它的职责边界非常单一：帮助 agent 管理一批 catalog-only 的 Tier 3 MCP / skill，保持低耦合、可扩展、易维护。
+它的职责边界非常单一：帮助 agent 管理一批可选的能力增强工具包，保持低耦合、可扩展、易维护。
 
 ## 当前 Catalog 范围
 
@@ -50,13 +50,13 @@ Agent 增强：
 ## 仓库结构
 
 ```text
-agent-tier3-catalog-starter/
+agent-powerpack/
 ├── SKILL.md
 ├── agents/openai.yaml
 ├── README.md
 ├── README.zh-CN.md
 ├── catalog/components/
-├── src/agent_tier3_catalog_starter/
+├── src/agent_powerpack/
 │   ├── cli.py
 │   ├── catalog.py
 │   ├── installer.py
@@ -77,7 +77,7 @@ pip install .
 然后运行：
 
 ```bash
-tier3-catalog --help
+agent-powerpack --help
 ```
 
 ## 核心命令
@@ -85,43 +85,43 @@ tier3-catalog --help
 列出推荐组件：
 
 ```bash
-tier3-catalog catalog list
+agent-powerpack catalog list
 ```
 
 查看组件说明：
 
 ```bash
-tier3-catalog catalog show github-mcp
+agent-powerpack catalog show github-mcp
 ```
 
 生成安装计划：
 
 ```bash
-tier3-catalog --workspace /path/to/project install github-mcp tavily-mcp --agent codex --mode plan
+agent-powerpack --workspace /path/to/project install github-mcp tavily-mcp --agent codex --mode plan
 ```
 
 执行安装引导并写入记录：
 
 ```bash
-tier3-catalog --workspace /path/to/project install github-mcp tavily-mcp --agent codex --mode apply
+agent-powerpack --workspace /path/to/project install github-mcp tavily-mcp --agent codex --mode apply
 ```
 
 记录跳过：
 
 ```bash
-tier3-catalog --workspace /path/to/project skip feishu-mcp --reason "Not needed for this workspace"
+agent-powerpack --workspace /path/to/project skip feishu-mcp --reason "Not needed for this workspace"
 ```
 
 体检：
 
 ```bash
-tier3-catalog --workspace /path/to/project doctor github-mcp tavily-mcp
+agent-powerpack --workspace /path/to/project doctor github-mcp tavily-mcp
 ```
 
 重新配置：
 
 ```bash
-tier3-catalog --workspace /path/to/project reconfigure github-mcp --agent codex --mode apply
+agent-powerpack --workspace /path/to/project reconfigure github-mcp --agent codex --mode apply
 ```
 
 ## 工作区输出
@@ -129,7 +129,7 @@ tier3-catalog --workspace /path/to/project reconfigure github-mcp --agent codex 
 CLI 会在目标工作区写入：
 
 ```text
-.tier3-catalog/
+.agent-powerpack/
 ├── .env.local
 ├── state.json
 └── generated/
@@ -152,7 +152,7 @@ CLI 会在目标工作区写入：
 
 ## 为什么单独做这个仓库
 
-主 starter 不应该持续膨胀。Tier 3 MCP / skill catalog 这个问题适合单独拆成一个轻量仓库，让 agent 把它当成“专用安装目录工具”来使用。
+主 starter 不应该持续膨胀。agent 能力增强工具包这件事适合单独拆成一个轻量仓库，让 agent 把它当成“专用安装与启用工具”来使用。
 
 ## 开发
 

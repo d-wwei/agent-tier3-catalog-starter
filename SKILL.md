@@ -1,11 +1,11 @@
 ---
-name: agent-tier3-catalog-starter
-description: Lightweight installable skill for recommending, selecting, guiding installation, and recording catalog-only Tier 3 MCPs and skills across Claude Code, Codex, and Gemini. Use it when the user wants a dedicated catalog manager for Feishu MCP, GitHub MCP, Vercel agent-browser, Sequential Thinking, OpenMemory/Mem0, Tavily, Exa, Firecrawl, Jina Reader, or Anthropic financial-services-plugins.
+name: agent-powerpack
+description: Lightweight installable skill for recommending, selecting, guiding installation, and recording agent capability powerpacks across Claude Code, Codex, and Gemini. Use it when the user wants a dedicated one-click enhancement catalog for Feishu MCP, GitHub MCP, Vercel agent-browser, Sequential Thinking, OpenMemory/Mem0, Tavily, Exa, Firecrawl, Jina Reader, or Anthropic financial-services-plugins.
 ---
 
-# Agent Tier 3 Catalog Starter
+# Agent Powerpack
 
-Use this skill when the user wants a dedicated tool for catalog-only Tier 3 MCPs and skills.
+Use this skill when the user wants a dedicated tool for one-click agent capability enhancement packs.
 
 ## Scope
 
@@ -24,16 +24,16 @@ Use this skill when the user wants a dedicated tool for catalog-only Tier 3 MCPs
 
 ## Working pattern
 
-1. Browse catalog with `tier3-catalog catalog list` or `tier3-catalog catalog show <id>`.
-2. Generate a workspace-scoped plan with `tier3-catalog install ... --mode plan`.
-3. Materialize env/snippet/state artifacts with `tier3-catalog install ... --mode apply`.
-4. Verify with `tier3-catalog doctor`.
-5. Re-run with `tier3-catalog reconfigure`.
+1. Browse catalog with `agent-powerpack catalog list` or `agent-powerpack catalog show <id>`.
+2. Generate a workspace-scoped plan with `agent-powerpack install ... --mode plan`.
+3. Materialize env/snippet/state artifacts with `agent-powerpack install ... --mode apply`.
+4. Verify with `agent-powerpack doctor`.
+5. Re-run with `agent-powerpack reconfigure`.
 
 ## Important paths
 
 - Catalog metadata: `catalog/components/*.json`
-- CLI entry: `src/agent_tier3_catalog_starter/cli.py`
-- Workspace state output: `.tier3-catalog/state.json`
-- Workspace secrets: `.tier3-catalog/.env.local`
-- Generated snippets: `.tier3-catalog/generated/`
+- CLI entry: `src/agent_powerpack/cli.py`
+- Workspace state output: `.agent-powerpack/state.json`
+- Workspace secrets: `.agent-powerpack/.env.local`
+- Generated snippets: `.agent-powerpack/generated/`

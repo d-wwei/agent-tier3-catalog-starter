@@ -20,7 +20,7 @@
     }
   ],
   "notes": [
-    "Keep API keys in .tier3-catalog/.env.local or your shell profile.",
+    "Keep API keys in .agent-powerpack/.env.local or your shell profile.",
     "Use generated snippets as copyable config, not as hidden automation."
   ]
 }

@@ -103,7 +103,7 @@ def read_env_file(path: Path) -> Dict[str, str]:
 
 def write_env_file(path: Path, values: Dict[str, str]) -> None:
     lines = [
-        "# Local secrets for tier3-catalog generated setup.",
+        "# Local secrets for agent-powerpack generated setup.",
         "# Keep this file out of version control.",
         "",
     ]
@@ -115,7 +115,7 @@ def write_env_file(path: Path, values: Dict[str, str]) -> None:
 
 def render_plan(agent: str, workspace: Path, components: Sequence[Component]) -> str:
     lines = [
-        f"# Tier 3 Catalog Plan",
+        f"# Agent Powerpack Plan",
         "",
         f"- Generated at: {utc_now()}",
         f"- Workspace: {workspace}",
@@ -150,7 +150,7 @@ def render_snippets(agent: str, components: Sequence[Component]) -> str:
     lines = [
         "# Generated config snippets",
         "",
-        "These snippets reference environment variables from `.tier3-catalog/.env.local`.",
+        "These snippets reference environment variables from `.agent-powerpack/.env.local`.",
         "",
     ]
     for component in components:
@@ -209,7 +209,7 @@ def apply_installation(
     return InstallResult(
         selected=selected_ids,
         skipped=skipped_ids,
-        state_file=workspace / ".tier3-catalog" / "state.json",
+        state_file=workspace / ".agent-powerpack" / "state.json",
         plan_file=plan_file,
         env_file=env_path(workspace),
         snippet_file=snippet_file,
@@ -229,7 +229,7 @@ def mark_skipped(workspace: Path, components: Sequence[Component], reason: str =
             "setup_url": component.setup_url,
         }
     save_state(workspace, current_state)
-    return workspace / ".tier3-catalog" / "state.json"
+    return workspace / ".agent-powerpack" / "state.json"
 
 
 def doctor(workspace: Path, components: Sequence[Component]) -> List[str]:

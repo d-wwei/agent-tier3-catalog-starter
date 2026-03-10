@@ -6,7 +6,7 @@ from importlib import resources
 from typing import Dict, List, Optional
 
 
-CATALOG_DIR = resources.files("agent_tier3_catalog_starter").joinpath("catalog_data/components")
+CATALOG_DIR = resources.files("agent_powerpack").joinpath("catalog_data/components")
 
 
 @dataclass(frozen=True)

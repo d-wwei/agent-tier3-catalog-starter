@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from agent_tier3_catalog_starter.cli import main
+from agent_powerpack.cli import main
 
 
 def test_catalog_list_json(capsys):
@@ -24,4 +24,4 @@ def test_plan_install(tmp_path: Path):
         ]
     )
     assert exit_code == 0
-    assert (tmp_path / ".tier3-catalog" / "generated" / "install-plan.md").exists()
+    assert (tmp_path / ".agent-powerpack" / "generated" / "install-plan.md").exists()

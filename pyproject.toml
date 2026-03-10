@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "agent-tier3-catalog-starter"
+name = "agent-powerpack"
 version = "0.1.0"
-description = "Lightweight starter and installable skill for catalog-only Tier 3 MCPs and skills."
+description = "Lightweight starter and installable skill for one-click agent capability powerpacks."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
@@ -15,7 +15,7 @@ authors = [
 dependencies = []
 
 [project.scripts]
-tier3-catalog = "agent_tier3_catalog_starter.cli:main"
+agent-powerpack = "agent_powerpack.cli:main"
 
 [tool.setuptools]
 package-dir = { "" = "src" }
@@ -25,4 +25,4 @@ include-package-data = true
 where = ["src"]
 
 [tool.setuptools.package-data]
-agent_tier3_catalog_starter = ["catalog_data/components/*.json"]
+agent_powerpack = ["catalog_data/components/*.json"]

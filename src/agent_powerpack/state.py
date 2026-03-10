@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Dict
 
 
-STATE_DIRNAME = ".tier3-catalog"
+STATE_DIRNAME = ".agent-powerpack"
 
 
 def utc_now() -> str:

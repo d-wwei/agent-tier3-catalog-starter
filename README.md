@@ -1,10 +1,10 @@
-# agent-tier3-catalog-starter
+# agent-powerpack
 
-Lightweight installable skill / starter for catalog-only Tier 3 MCPs and skills.
+Lightweight installable skill / starter for one-click agent capability powerpacks.
 
 This repository is intentionally narrow:
 
-- Recommends a curated Tier 3 catalog
+- Recommends a curated capability powerpack catalog
 - Lets an agent list, explain, select, plan, and apply setup artifacts
 - Prompts for required API keys when running interactively
 - Records component state as `planned`, `installed`, `self-managed`, or `skipped`
@@ -12,7 +12,7 @@ This repository is intentionally narrow:
 
 ## Positioning
 
-`agent-tier3-catalog-starter` is a dedicated catalog manager for Claude Code, Codex, and Gemini agents.
+`agent-powerpack` is a dedicated capability powerpack manager for Claude Code, Codex, and Gemini agents.
 
 It is not:
 
@@ -49,13 +49,13 @@ Financial:
 ## Repository Structure
 
 ```text
-agent-tier3-catalog-starter/
+agent-powerpack/
 ├── SKILL.md
 ├── agents/openai.yaml
 ├── README.md
 ├── README.zh-CN.md
 ├── catalog/components/
-├── src/agent_tier3_catalog_starter/
+├── src/agent_powerpack/
 │   ├── cli.py
 │   ├── catalog.py
 │   ├── installer.py
@@ -76,7 +76,7 @@ pip install .
 Then use:
 
 ```bash
-tier3-catalog --help
+agent-powerpack --help
 ```
 
 ## Usage
@@ -84,43 +84,43 @@ tier3-catalog --help
 List recommended components:
 
 ```bash
-tier3-catalog catalog list
+agent-powerpack catalog list
 ```
 
 Show one component:
 
 ```bash
-tier3-catalog catalog show github-mcp
+agent-powerpack catalog show github-mcp
 ```
 
 Generate a workspace-scoped installation plan:
 
 ```bash
-tier3-catalog --workspace /path/to/project install github-mcp tavily-mcp --agent codex --mode plan
+agent-powerpack --workspace /path/to/project install github-mcp tavily-mcp --agent codex --mode plan
 ```
 
 Apply setup artifacts and record state:
 
 ```bash
-tier3-catalog --workspace /path/to/project install github-mcp tavily-mcp --agent codex --mode apply
+agent-powerpack --workspace /path/to/project install github-mcp tavily-mcp --agent codex --mode apply
 ```
 
 Record skipped components:
 
 ```bash
-tier3-catalog --workspace /path/to/project skip feishu-mcp --reason "Not needed for this workspace"
+agent-powerpack --workspace /path/to/project skip feishu-mcp --reason "Not needed for this workspace"
 ```
 
 Check records and missing env vars:
 
 ```bash
-tier3-catalog --workspace /path/to/project doctor github-mcp tavily-mcp
+agent-powerpack --workspace /path/to/project doctor github-mcp tavily-mcp
 ```
 
 Re-run setup:
 
 ```bash
-tier3-catalog --workspace /path/to/project reconfigure github-mcp --agent codex --mode apply
+agent-powerpack --workspace /path/to/project reconfigure github-mcp --agent codex --mode apply
 ```
 
 ## Workspace Outputs
@@ -128,7 +128,7 @@ tier3-catalog --workspace /path/to/project reconfigure github-mcp --agent codex 
 The CLI writes lightweight records into the target workspace:
 
 ```text
-.tier3-catalog/
+.agent-powerpack/
 ├── .env.local
 ├── state.json
 └── generated/
@@ -151,7 +151,7 @@ Notes:
 
 ## Why This Exists
 
-Main companion starters tend to accumulate too many responsibilities. This repository keeps the Tier 3 MCP / skill catalog concern isolated so the agent can use it as a dedicated tool.
+Main companion starters tend to accumulate too many responsibilities. This repository keeps agent capability powerpacks isolated so the agent can use them as a dedicated enhancement tool.
 
 ## Development
 

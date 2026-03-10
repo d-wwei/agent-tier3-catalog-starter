@@ -14,6 +14,6 @@
   "env_vars": [],
   "notes": [
     "Treat as guided install unless your environment already standardizes Anthropic plugin onboarding.",
-    "Record completion in .tier3-catalog/state.json after manual setup."
+    "Record completion in .agent-powerpack/state.json after manual setup."
   ]
 }

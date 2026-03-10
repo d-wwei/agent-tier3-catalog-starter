@@ -5,5 +5,5 @@ __pycache__/
 dist/
 build/
 *.egg-info/
-.tier3-catalog/.env.local
-.tier3-catalog/generated/
+.agent-powerpack/.env.local
+.agent-powerpack/generated/
